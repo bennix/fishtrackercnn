@@ -1,21 +1,25 @@
-# Licensing
+# Licensing · 许可范围
 
-SPDX-License-Identifier: GPL-3.0-only
+## Independent work by Xu Zhiping (bennix)
 
-The original code authored by bennix in this repository is licensed under the
-GNU General Public License, version 3 only. See [LICENSE](LICENSE) for the full
-license text. This grant does not permit choosing a later GPL version.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies from this revision
+only to original, independently separable work created solely by Xu Zhiping
+(bennix) for which he holds the right to grant this license. The SPDX
+expression for that work is \`LicenseRef-MITNC-1.0\`. Section 2 excludes
+Anthropic and the other parties defined there. This is a source-available
+license. Redistributors must preserve its notices and exclusion.
 
-This software is distributed without any warranty, including the implied
-warranties of merchantability or fitness for a particular purpose.
+Third-party and upstream material, joint contributions, dependencies, works
+of uncertain authorship and material with separate terms remain under their
+respective terms. Keep all copyright, attribution and license notices.
+MITNC adds no restriction to those works or to any work governed as a whole
+by a copyleft license. Prior versions and existing grants remain unaffected.
 
-Third-party code, dependencies, assets, and other material retain their original
-copyright notices and license terms. This declaration does not replace those
-terms or claim ownership of that material. Existing third-party notices and
-source-file license headers remain applicable. Previous root license texts,
-where present, are preserved under LICENSES/ for attribution and compliance;
-they continue to apply to material received under those licenses. Previous
-releases and grants remain governed by the terms under which they were issued.
+The [previous GPLv3 text](LICENSES/GPL-3.0-only.txt) remains available
+for earlier grants and any material that continues to be GPL-covered.
 
-The GPL-3.0-only declaration above governs bennix-authored code in this revision
-where older project-level documentation or package metadata states otherwise.
+## 中文说明
+
+自本次修订起，[MITNC-1.0](LICENSE) 仅适用于徐志平（bennix）独立创作、可单独使用且有权授权的原创内容。第 2 条排除 Anthropic 及该条定义的其他主体。再分发时须保留协议要求的声明与排除条款。
+
+上游及第三方内容、合作成果、依赖项、权属不明或另有许可的材料仍按原条款使用，并保留原有版权和署名。MITNC 不对这些内容或适用 GPL、AGPL 等协议的整体增加限制。历史版本及已经授予的权利继续有效。
